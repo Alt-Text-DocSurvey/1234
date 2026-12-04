@@ -1,0 +1,23 @@
+Group,Venue,Total,High,Medium,Low,Already_cited,Missing
+Core,ACM ASSETS,144,85,59,0,0,144
+Core,ACM CHI (incl. CHI EA),98,68,24,6,0,98
+Core,ACM W4A (Web for All),44,33,11,0,0,44
+Core,ACM TACCESS,29,13,16,0,0,29
+Core,IEEE TVCG (incl. IEEE VIS full papers),20,10,4,6,0,20
+Core,Universal Access in the Information Society,17,13,4,0,0,17
+Core,Computer Graphics Forum (EuroVis),12,8,1,3,0,12
+Core,ACM UIST,10,7,3,0,0,10
+Core,ACM IUI,8,8,0,0,0,8
+Core,IEEE CG&A,3,1,2,0,0,3
+Core,IEEE VIS (short papers / proceedings),2,2,0,0,0,2
+Support,ACL (incl. Findings),41,7,2,32,0,41
+Support,EMNLP (incl. Findings),18,7,0,11,0,18
+Support,CVPR (incl. workshops),13,2,9,2,0,13
+Support,ICCV (incl. workshops),11,1,5,5,0,11
+Support,ICDAR (incl. workshops),8,0,2,6,0,8
+Support,ACM/IEEE JCDL,4,1,1,2,0,4
+Support,ACM DocEng,3,2,1,0,0,3
+Support,NAACL,3,1,0,2,0,3
+Support,NeurIPS,3,2,0,1,0,3
+Support,TACL,1,0,0,1,0,1
+ALL,TOTAL,492,271,144,77,0,492

@@ -1,0 +1,310 @@
+source,query,venue_hits
+DBLP,alt text,0
+DBLP,alt-text,0
+DBLP,alttext,0
+DBLP,alternative text,0
+DBLP,alt tag,0
+DBLP,image description,0
+DBLP,image descriptions,0
+DBLP,describing images,0
+DBLP,visual description,0
+DBLP,audio description image,0
+DBLP,chart description,0
+DBLP,chart descriptions,0
+DBLP,chart caption,0
+DBLP,chart captioning,0
+DBLP,chart summarization,0
+DBLP,chart summary,0
+DBLP,chart-to-text,0
+DBLP,chart to text,0
+DBLP,chart accessibility,0
+DBLP,accessible chart,0
+DBLP,accessible charts,0
+DBLP,accessible visualization,0
+DBLP,accessible visualizations,0
+DBLP,accessible data visualization,0
+DBLP,visualization accessibility,0
+DBLP,visualization blind,0
+DBLP,visualization screen reader,0
+DBLP,visualization captioning,0
+DBLP,visualization caption,0
+DBLP,natural language description visualization,0
+DBLP,chart screen reader,0
+DBLP,graph blind,0
+DBLP,chart blind,0
+DBLP,chart low vision,0
+DBLP,chart visually impaired,0
+DBLP,visualization visually impaired,0
+DBLP,visualization low vision,0
+DBLP,tactile chart,0
+DBLP,tactile graphics,0
+DBLP,data sonification,0
+DBLP,sonification chart,0
+DBLP,chart question answering,0
+DBLP,chart understanding,0
+DBLP,infographic,0
+DBLP,figure caption,0
+DBLP,figure captioning,0
+DBLP,scientific figure,0
+DBLP,figure description,0
+DBLP,diagram description,0
+DBLP,diagram accessibility,0
+DBLP,math accessibility,0
+DBLP,accessible pdf,0
+DBLP,pdf accessibility,0
+DBLP,document accessibility,0
+DBLP,accessible document,0
+DBLP,scientific document accessibility,0
+DBLP,table accessibility,0
+DBLP,image captioning blind,0
+DBLP,captioning visually impaired,0
+DBLP,vizwiz,0
+DBLP,blind image,0
+DBLP,blind photo,0
+DBLP,screen reader image,0
+DBLP,screen reader images,0
+DBLP,visually impaired image,0
+DBLP,low vision image,0
+DBLP,blind low vision,0
+DBLP,BLV,0
+DBLP,screen reader,0
+DBLP,social media image accessibility,0
+DBLP,web image accessibility,0
+DBLP,image accessibility,0
+DBLP,table image description,0
+DBLP,table accessibility blind,0
+DBLP,table screen reader,0
+DBLP,table-to-text,0
+DBLP,table to text,0
+DBLP,flowchart description,0
+DBLP,flowchart accessibility,0
+DBLP,diagram blind,0
+DBLP,diagram screen reader,0
+DBLP,diagram captioning,0
+DBLP,math formula accessibility,0
+DBLP,mathml accessibility,0
+DBLP,math screen reader,0
+DBLP,mathematical formula blind,0
+DBLP,math speech,0
+DBLP,equation accessibility,0
+DBLP,icon description screen reader,0
+DBLP,widget captioning,0
+DBLP,icon labeling,0
+DBLP,ui accessibility image,0
+OpenAlex[TVCG],"""alt text""",15
+OpenAlex[TVCG],"""alt-text""",15
+OpenAlex[TVCG],"""alternative text""",18
+OpenAlex[TVCG],"""image description""",13
+OpenAlex[TVCG],"""image descriptions""",13
+OpenAlex[TVCG],"""chart description""",8
+OpenAlex[TVCG],"""chart summarization""",30
+OpenAlex[TVCG],"""chart captioning""",16
+OpenAlex[TVCG],"""chart-to-text""",51
+OpenAlex[TVCG],"""accessible visualization""",41
+OpenAlex[TVCG],"""visualization accessibility""",39
+OpenAlex[TVCG],"""chart accessibility""",7
+OpenAlex[TVCG],"""accessible charts""",3
+OpenAlex[TVCG],"""figure captioning""",25
+OpenAlex[TVCG],"""scientific figures"" blind",0
+OpenAlex[TVCG],"""screen reader"" chart",17
+OpenAlex[TVCG],"""screen reader"" visualization",18
+OpenAlex[TVCG],"""screen reader"" image",17
+OpenAlex[TVCG],"""screen reader"" figure",14
+OpenAlex[TVCG],"""blind and low vision""",16
+OpenAlex[TVCG],"""blind or low vision""",16
+OpenAlex[TVCG],"""blind and low-vision""",16
+OpenAlex[TVCG],"""visually impaired"" chart",32
+OpenAlex[TVCG],"""visually impaired"" image",36
+OpenAlex[TVCG],"""visually impaired"" visualization",40
+OpenAlex[TVCG],"""low vision"" chart",21
+OpenAlex[TVCG],"""tactile graphics""",12
+OpenAlex[TVCG],"""data sonification""",12
+OpenAlex[TVCG],"""PDF accessibility""",0
+OpenAlex[TVCG],"""accessible PDF""",0
+OpenAlex[TVCG],"""document accessibility""",0
+OpenAlex[TVCG],"""table"" ""screen reader""",17
+OpenAlex[TVCG],"""flowchart"" blind",14
+OpenAlex[TVCG],"""diagram"" ""screen reader""",12
+OpenAlex[TVCG],"""math accessibility""",0
+OpenAlex[TVCG],"""MathML"" blind",0
+OpenAlex[TVCG],"""widget captioning""",0
+OpenAlex[CGF],"""alt text""",6
+OpenAlex[CGF],"""alt-text""",6
+OpenAlex[CGF],"""alternative text""",9
+OpenAlex[CGF],"""image description""",10
+OpenAlex[CGF],"""image descriptions""",10
+OpenAlex[CGF],"""chart description""",9
+OpenAlex[CGF],"""chart summarization""",9
+OpenAlex[CGF],"""chart captioning""",6
+OpenAlex[CGF],"""chart-to-text""",11
+OpenAlex[CGF],"""accessible visualization""",14
+OpenAlex[CGF],"""visualization accessibility""",13
+OpenAlex[CGF],"""chart accessibility""",6
+OpenAlex[CGF],"""accessible charts""",4
+OpenAlex[CGF],"""figure captioning""",8
+OpenAlex[CGF],"""scientific figures"" blind",2
+OpenAlex[CGF],"""screen reader"" chart",12
+OpenAlex[CGF],"""screen reader"" visualization",13
+OpenAlex[CGF],"""screen reader"" image",11
+OpenAlex[CGF],"""screen reader"" figure",12
+OpenAlex[CGF],"""blind and low vision""",6
+OpenAlex[CGF],"""blind or low vision""",6
+OpenAlex[CGF],"""blind and low-vision""",6
+OpenAlex[CGF],"""visually impaired"" chart",13
+OpenAlex[CGF],"""visually impaired"" image",15
+OpenAlex[CGF],"""visually impaired"" visualization",15
+OpenAlex[CGF],"""low vision"" chart",9
+OpenAlex[CGF],"""tactile graphics""",2
+OpenAlex[CGF],"""data sonification""",9
+OpenAlex[CGF],"""PDF accessibility""",0
+OpenAlex[CGF],"""accessible PDF""",0
+OpenAlex[CGF],"""document accessibility""",0
+OpenAlex[CGF],"""table"" ""screen reader""",12
+OpenAlex[CGF],"""flowchart"" blind",1
+OpenAlex[CGF],"""diagram"" ""screen reader""",7
+OpenAlex[CGF],"""math accessibility""",0
+OpenAlex[CGF],"""MathML"" blind",0
+OpenAlex[CGF],"""widget captioning""",0
+OpenAlex[CG&A],"""alt text""",1
+OpenAlex[CG&A],"""alt-text""",1
+OpenAlex[CG&A],"""alternative text""",1
+OpenAlex[CG&A],"""image description""",1
+OpenAlex[CG&A],"""image descriptions""",1
+OpenAlex[CG&A],"""chart description""",0
+OpenAlex[CG&A],"""chart summarization""",1
+OpenAlex[CG&A],"""chart captioning""",0
+OpenAlex[CG&A],"""chart-to-text""",0
+OpenAlex[CG&A],"""accessible visualization""",6
+OpenAlex[CG&A],"""visualization accessibility""",3
+OpenAlex[CG&A],"""chart accessibility""",0
+OpenAlex[CG&A],"""accessible charts""",1
+OpenAlex[CG&A],"""figure captioning""",1
+OpenAlex[CG&A],"""scientific figures"" blind",0
+OpenAlex[CG&A],"""screen reader"" chart",4
+OpenAlex[CG&A],"""screen reader"" visualization",4
+OpenAlex[CG&A],"""screen reader"" image",2
+OpenAlex[CG&A],"""screen reader"" figure",3
+OpenAlex[CG&A],"""blind and low vision""",4
+OpenAlex[CG&A],"""blind or low vision""",4
+OpenAlex[CG&A],"""blind and low-vision""",4
+OpenAlex[CG&A],"""visually impaired"" chart",2
+OpenAlex[CG&A],"""visually impaired"" image",5
+OpenAlex[CG&A],"""visually impaired"" visualization",5
+OpenAlex[CG&A],"""low vision"" chart",4
+OpenAlex[CG&A],"""tactile graphics""",1
+OpenAlex[CG&A],"""data sonification""",6
+OpenAlex[CG&A],"""PDF accessibility""",0
+OpenAlex[CG&A],"""accessible PDF""",0
+OpenAlex[CG&A],"""document accessibility""",0
+OpenAlex[CG&A],"""table"" ""screen reader""",2
+OpenAlex[CG&A],"""flowchart"" blind",1
+OpenAlex[CG&A],"""diagram"" ""screen reader""",1
+OpenAlex[CG&A],"""math accessibility""",0
+OpenAlex[CG&A],"""MathML"" blind",0
+OpenAlex[CG&A],"""widget captioning""",0
+OpenAlex[TACCESS],"""alt text""",17
+OpenAlex[TACCESS],"""alt-text""",17
+OpenAlex[TACCESS],"""alternative text""",13
+OpenAlex[TACCESS],"""image description""",13
+OpenAlex[TACCESS],"""image descriptions""",13
+OpenAlex[TACCESS],"""chart description""",2
+OpenAlex[TACCESS],"""chart summarization""",0
+OpenAlex[TACCESS],"""chart captioning""",0
+OpenAlex[TACCESS],"""chart-to-text""",0
+OpenAlex[TACCESS],"""accessible visualization""",4
+OpenAlex[TACCESS],"""visualization accessibility""",4
+OpenAlex[TACCESS],"""chart accessibility""",1
+OpenAlex[TACCESS],"""accessible charts""",2
+OpenAlex[TACCESS],"""figure captioning""",1
+OpenAlex[TACCESS],"""scientific figures"" blind",0
+OpenAlex[TACCESS],"""screen reader"" chart",12
+OpenAlex[TACCESS],"""screen reader"" visualization",20
+OpenAlex[TACCESS],"""screen reader"" image",32
+OpenAlex[TACCESS],"""screen reader"" figure",31
+OpenAlex[TACCESS],"""blind and low vision""",38
+OpenAlex[TACCESS],"""blind or low vision""",38
+OpenAlex[TACCESS],"""blind and low-vision""",38
+OpenAlex[TACCESS],"""visually impaired"" chart",14
+OpenAlex[TACCESS],"""visually impaired"" image",43
+OpenAlex[TACCESS],"""visually impaired"" visualization",23
+OpenAlex[TACCESS],"""low vision"" chart",15
+OpenAlex[TACCESS],"""tactile graphics""",21
+OpenAlex[TACCESS],"""data sonification""",6
+OpenAlex[TACCESS],"""PDF accessibility""",5
+OpenAlex[TACCESS],"""accessible PDF""",5
+OpenAlex[TACCESS],"""document accessibility""",2
+OpenAlex[TACCESS],"""table"" ""screen reader""",36
+OpenAlex[TACCESS],"""flowchart"" blind",3
+OpenAlex[TACCESS],"""diagram"" ""screen reader""",17
+OpenAlex[TACCESS],"""math accessibility""",1
+OpenAlex[TACCESS],"""MathML"" blind",1
+OpenAlex[TACCESS],"""widget captioning""",0
+OpenAlex[UAIS],"""alt text""",29
+OpenAlex[UAIS],"""alt-text""",29
+OpenAlex[UAIS],"""alternative text""",59
+OpenAlex[UAIS],"""image description""",15
+OpenAlex[UAIS],"""image descriptions""",15
+OpenAlex[UAIS],"""chart description""",0
+OpenAlex[UAIS],"""chart summarization""",1
+OpenAlex[UAIS],"""chart captioning""",1
+OpenAlex[UAIS],"""chart-to-text""",2
+OpenAlex[UAIS],"""accessible visualization""",4
+OpenAlex[UAIS],"""visualization accessibility""",2
+OpenAlex[UAIS],"""chart accessibility""",4
+OpenAlex[UAIS],"""accessible charts""",4
+OpenAlex[UAIS],"""figure captioning""",2
+OpenAlex[UAIS],"""scientific figures"" blind",1
+OpenAlex[UAIS],"""screen reader"" chart",24
+OpenAlex[UAIS],"""screen reader"" visualization",33
+OpenAlex[UAIS],"""screen reader"" image",92
+OpenAlex[UAIS],"""screen reader"" figure",76
+OpenAlex[UAIS],"""blind and low vision""",33
+OpenAlex[UAIS],"""blind or low vision""",33
+OpenAlex[UAIS],"""blind and low-vision""",33
+OpenAlex[UAIS],"""visually impaired"" chart",24
+OpenAlex[UAIS],"""visually impaired"" image",88
+OpenAlex[UAIS],"""visually impaired"" visualization",51
+OpenAlex[UAIS],"""low vision"" chart",19
+OpenAlex[UAIS],"""tactile graphics""",3
+OpenAlex[UAIS],"""data sonification""",2
+OpenAlex[UAIS],"""PDF accessibility""",5
+OpenAlex[UAIS],"""accessible PDF""",6
+OpenAlex[UAIS],"""document accessibility""",7
+OpenAlex[UAIS],"""table"" ""screen reader""",102
+OpenAlex[UAIS],"""flowchart"" blind",12
+OpenAlex[UAIS],"""diagram"" ""screen reader""",19
+OpenAlex[UAIS],"""math accessibility""",2
+OpenAlex[UAIS],"""MathML"" blind",5
+OpenAlex[UAIS],"""widget captioning""",0
+OpenAlex[global],"""alt text""",1000
+OpenAlex[global],"""alt-text""",1000
+OpenAlex[global],"""alternative text""",1000
+OpenAlex[global],"""image description""",1000
+OpenAlex[global],"""image descriptions""",1000
+OpenAlex[global],"""chart description""",1000
+OpenAlex[global],"""chart summarization""",1000
+OpenAlex[global],"""chart captioning""",433
+OpenAlex[global],"""chart-to-text""",1000
+OpenAlex[global],"""accessible visualization""",1000
+OpenAlex[global],"""visualization accessibility""",971
+OpenAlex[global],"""chart accessibility""",338
+OpenAlex[global],"""accessible charts""",1000
+OpenAlex[global],"""figure captioning""",1000
+OpenAlex[global],"""scientific figures"" blind",638
+OpenAlex[global],"""screen reader"" chart",1000
+OpenAlex[global],"""screen reader"" visualization",1000
+OpenAlex[global],"""screen reader"" image",1000
+OpenAlex[global],"""screen reader"" figure",1000
+OpenAlex[global],"""blind and low vision""",1000
+OpenAlex[global],"""blind or low vision""",1000
+OpenAlex[global],"""blind and low-vision""",1000
+OpenAlex[global],"""visually impaired"" chart",1000
+OpenAlex[global],"""visually impaired"" image",1000
+OpenAlex[global],"""visually impaired"" visualization",1000
+OpenAlex[global],"""low vision"" chart",1000
+OpenAlex[global],"""tactile graphics""",1000
+OpenAlex[global],"""data sonification""",1000
+OpenAlex[global],"""PDF accessibility""",1000
+OpenAlex[global],"""accessible PDF""",963
+OpenAlex[global],"""document accessibility""",1000
+OpenAlex[global],"""table"" ""screen reader""",1000
