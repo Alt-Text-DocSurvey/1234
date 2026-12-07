@@ -2,7 +2,7 @@
 
 # Alt-Text Generation for Documents: A Survey
 
-**Subrata Pramanik\*, Vivek Vishwakarma, Mohammed Javed, David Doermann**
+**Subrata Pramanik\*, Vivek Vishwakarma, Amritansh Maurya, Mohammed Javed, David Doermann**
 
 Indian Institute of Information Technology Allahabad · University at Buffalo
 
@@ -62,7 +62,7 @@ If you find this survey or repository useful, please cite:
 ```bibtex
 @article{pramanik2026alttext,
   title   = {Alt-Text Generation for Documents: A Survey},
-  author  = {Pramanik, Subrata and Vishwakarma, Vivek and Javed, Mohammed and Doermann, David},
+  author  = {Pramanik, Subrata and Vishwakarma, Vivek and Maurya, Amritansh and Javed, Mohammed and Doermann, David},
   journal = {IEEE Transactions on Visualization and Computer Graphics},
   note    = {Under review},
   year    = {2026}
