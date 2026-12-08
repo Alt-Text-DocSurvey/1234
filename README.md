@@ -111,23 +111,22 @@ We followed PRISMA 2020. OpenAlex was queried in November 2026 with **37 phrases
 
 *Table 6 in the paper.* Venues covered by the search: core venues in accessibility, HCI, and visualization (left) and supporting venues in NLP, vision, and document analysis (right). Cand.: candidate records after automatic filtering; Incl.: studies included from the search. Further studies were added through citation searching.
 
-| **Core venues** | **Supporting venues** |
-|:---|:---|
-| **Venue** | Cand. |
-| ACM ASSETS | 144 |
-| ACM CHI | 98 |
-| ACM W4A | 44 |
-| ACM TACCESS | 29 |
-| UAIS | 17 |
-| ACM UIST | 10 |
-| ACM IUI | 8 |
-| IEEE TVCG | 20 |
-| CGF (EuroVis) | 12 |
-| IEEE PacificVis | 2 |
-| IEEE CG&A | 3 |
-| EuroVis short papers | 0 |
-| IEEE VIS short papers | 0 |
-| **Total (both groups)** | **492** |
+| **Core venue** | **Cand.** | **Incl.** | **Supporting venue** | **Cand.** | **Incl.** |
+|:---|---:|---:|:---|---:|---:|
+| ACM ASSETS | 144 | 37 | ACL | 41 | 12 |
+| ACM CHI | 98 | 34 | EMNLP | 18 | 7 |
+| ACM W4A | 44 | 14 | NAACL | 3 | 1 |
+| ACM TACCESS | 29 | 5 | TACL | 1 | 1 |
+| UAIS | 17 | 3 | CVPR | 13 | 1 |
+| ACM UIST | 10 | 3 | ICCV | 11 | 1 |
+| ACM IUI | 8 | 5 | ECCV | 0 | 0 |
+| IEEE TVCG | 20 | 12 | NeurIPS | 3 | 1 |
+| CGF (EuroVis) | 12 | 10 | ICDAR | 8 | 0 |
+| IEEE PacificVis | 2 | 0 | IJDAR | 0 | 0 |
+| IEEE CG&A | 3 | 0 | ACM DocEng | 3 | 0 |
+| EuroVis short papers | 0 | 0 | JCDL | 4 | 0 |
+| IEEE VIS short papers | 0 | 0 |  |  |  |
+| **Total (both groups)** | **492** | **147** |  |  |  |
 
 [⬆ Back to menu](#menu)
 
