@@ -2,7 +2,7 @@
 
 # Alt-Text Generation for Documents: A Survey
 
-**Subrata Pramanik\*, Vivek Vishwakarma, Amritansh Maurya, Mohammed Javed, David Doermann**
+**Subrata Pramanik\*** [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-5676-4312), **Vivek Vishwakarma** [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-1968-1141), **Amritansh Maurya** [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0001-8605-6990), **Mohammed Javed** [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-3019-7401), **David Doermann** [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-1639-4561)
 
 Indian Institute of Information Technology Allahabad · University at Buffalo
 
@@ -42,16 +42,16 @@ Charts, tables, diagrams, formulas, and photographs carry much of the content of
 
 ## Reader's Guide
 
-*Table 2 in the paper.* Reader's guide in this survey paper for some basic questions with alt-text generation
+*Table II in the paper.* Reader's guide in this survey paper for some basic questions with alt-text generation
 
 | **Question** | **Where** |
 |:---|:---|
-| What exactly is alt-text, and how does it differ from a caption? | Sec. 2.1; Fig. 4 |
-| Why is asking an LVLM to "describe this image" not enough? | Sec. 2.3; F3 |
-| Why are charts, tables, and formulas different from photos? | Sec. 5; Table 8 |
-| What are the main approaches? | Sec. 2.5; Fig. 6 |
-| What can go wrong, and how do I judge a method? | Sec. 7; Tables 12, 14 |
-| Which approach should I use, and what should I read next? | Sec. 8.4; Table 18 |
+| What exactly is alt-text, and how does it differ from a caption? | Sec. II-A; Fig. 4 |
+| Why is asking an LVLM to "describe this image" not enough? | Sec. II-C; F3 |
+| Why are charts, tables, and formulas different from photos? | Sec. V; Table VIII |
+| What are the main approaches? | Sec. II-E; Fig. 6 |
+| What can go wrong, and how do I judge a method? | Sec. VII; Tables XII, XIV |
+| Which approach should I use, and what should I read next? | Sec. VIII-D; Table XVIII |
 
 [⬆ Back to menu](#menu)
 
@@ -109,7 +109,7 @@ We followed PRISMA 2020. OpenAlex was queried in November 2026 with **37 phrases
 
 ### Venues Covered
 
-*Table 6 in the paper.* Venues covered by the search: core venues in accessibility, HCI, and visualization (left) and supporting venues in NLP, vision, and document analysis (right). Cand.: candidate records after automatic filtering; Incl.: studies included from the search. Further studies were added through citation searching.
+*Table VI in the paper.* Venues covered by the search: core venues in accessibility, HCI, and visualization (left) and supporting venues in NLP, vision, and document analysis (right). Cand.: candidate records after automatic filtering; Incl.: studies included from the search. Further studies were added through citation searching.
 
 | **Core venue** | **Cand.** | **Incl.** | **Supporting venue** | **Cand.** | **Incl.** |
 |:---|---:|---:|:---|---:|---:|
@@ -140,7 +140,7 @@ Everything needed to check the corpus is in [`data/`](./data):
 | [`all_relevant_492.csv`](./data/all_relevant_492.csv) | The 492 candidates in the 25 venues, with relevance score, visual type, DOI, URL, and the queries that found each one |
 | [`other_venues_2525.csv`](./data/other_venues_2525.csv) | The 2,525 records excluded as published outside the 25 venues |
 | [`queries_log_309.csv`](./data/queries_log_309.csv) | Every query run (source, query string, number of hits) |
-| [`by_venue.csv`](./data/by_venue.csv), [`by_year.csv`](./data/by_year.csv), [`venue_x_year.csv`](./data/venue_x_year.csv), [`by_visual_type.csv`](./data/by_visual_type.csv) | Counts behind Table 6 and Fig. 1 of the paper |
+| [`by_venue.csv`](./data/by_venue.csv), [`by_year.csv`](./data/by_year.csv), [`venue_x_year.csv`](./data/venue_x_year.csv), [`by_visual_type.csv`](./data/by_visual_type.csv) | Counts behind Table VI and Fig. 1 of the paper |
 | [`alttext_papers_ALL_missing.bib`](./data/alttext_papers_ALL_missing.bib) | BibTeX of the screened candidates |
 | [`survey_references.bib`](./data/survey_references.bib) | BibTeX of all references cited in the paper |
 
@@ -158,7 +158,7 @@ A **caption** accompanies a visual for every reader; **alt text** *replaces* the
 
 ### Alt-Text Generation in Four Questions
 
-*Table 5 in the paper.* Alt-text generation in four questions, linked to the inputs of (1).
+*Table V in the paper.* Alt-text generation in four questions, linked to the inputs of (1).
 
 | **Question** | Typical answers | Input (1) |
 |:---|:---|:---|
@@ -185,7 +185,7 @@ where *v* is the visual, *c* its document context, *d* any structured source, an
 
 ### Qualitative Comparison of Paradigms
 
-*Table 16 in the paper.* Qualitative comparison of generation paradigms, based on the reviewed studies. H: high; M: medium; L: low.
+*Table XVI in the paper.* Qualitative comparison of generation paradigms, based on the reviewed studies. H: high; M: medium; L: low.
 
 | **Criterion** | P1 | P2 | P3 | P4 | P5 |
 |:---|:---|:---|:---|:---|:---|
@@ -201,7 +201,7 @@ where *v* is the visual, *c* its document context, *d* any structured source, an
 
 ### Comparison with Existing Reviews
 
-*Table 1 in the paper.* Comparison with existing reviews. Img.: natural images; Cha.: charts; Tab.: tables; Dia.: diagrams; For.: formulas; Doc.: document-level systems; Gen.: generation methods; BLV: evaluation with BLV readers; LVLM: coverage of large vision–language models. ✓: covered; ○: partly; ✗: not covered.
+*Table I in the paper.* Comparison with existing reviews. Img.: natural images; Cha.: charts; Tab.: tables; Dia.: diagrams; For.: formulas; Doc.: document-level systems; Gen.: generation methods; BLV: evaluation with BLV readers; LVLM: coverage of large vision–language models. ✓: covered; ○: partly; ✗: not covered.
 
 | **Review** | Year | Img. | Cha. | Tab. | Dia. | For. | Doc. | Gen. | BLV | LVLM |
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|:---|
@@ -221,7 +221,7 @@ where *v* is the visual, *c* its document context, *d* any structured source, an
 
 Representative Datasets
 
-*Table 7 in the paper.* Summary of representative datasets for alt-text generation and related description tasks. *Alt-text oriented*: whether the text was written, selected, or validated for readers who cannot see the visual (✓: yes; ○: partly; ✗: no). –: not stated here. [link] directs to paper websites; [code] directs to code websites.
+*Table VII in the paper.* Summary of representative datasets for alt-text generation and related description tasks. *Alt-text oriented*: whether the text was written, selected, or validated for readers who cannot see the visual (✓: yes; ○: partly; ✗: no). –: not stated here. [link] directs to paper websites; [code] directs to code websites.
 
 | **Dataset** | Year | Visual type | Source of text | Scale | Alt-text oriented | Links |
 |:---|:---|:---|:---|:---|:---|:---|
@@ -260,7 +260,7 @@ Representative Datasets
 
 ### Each Type of Visual at a Glance
 
-*Table 8 in the paper.* Each type of visual at a glance. The template is the same for every row; the subsections give the evidence. *v→d*: structure recovered from the visual and then used for generation.
+*Table VIII in the paper.* Each type of visual at a glance. The template is the same for every row; the subsections give the evidence. *v→d*: structure recovered from the visual and then used for generation.
 
 | **Visual** | Problem: what must survive | Main approaches | What works | What remains unsolved |
 |:---|:---|:---|:---|:---|
@@ -274,7 +274,7 @@ Representative Datasets
 
 ### Methods by Visual Type and Paradigm
 
-*Table 9 in the paper.* Representative methods mapped onto type of visual and generation paradigm (Section 2.5). A method appears in more than one cell when it combines paradigms; for diagrams, closely related understanding tasks are included because they provide components for description. –: no representative study in our selection.
+*Table IX in the paper.* Representative methods mapped onto type of visual and generation paradigm (Section II-E). A method appears in more than one cell when it combines paradigms; for diagrams, closely related understanding tasks are included because they provide components for description. –: no representative study in our selection.
 
 | Type of visual | P1: Rule / template / retrieval | P2: Task-specific neural | P3: Fine-tuned pretrained | P4: Large (vision–)language models | P5: Human–AI co-authoring |
 |:---|:---|:---|:---|:---|:---|
@@ -292,7 +292,7 @@ Representative Datasets
 
 ### Representative Systems
 
-*Table 10 in the paper.* Representative systems that integrate alt-text generation into documents and platforms. *Paradigm*: P1 rule, template, or retrieval; P2 task-specific neural; P3 fine-tuned pretrained; P4 large (vision–)language model; P5 human–AI co-authoring. *Inputs* (see (1)): *v* visual; *c* document context; *d* structured source; *v→d* structure recovered from the visual. [link] directs to paper websites; [code] directs to code websites.
+*Table X in the paper.* Representative systems that integrate alt-text generation into documents and platforms. *Paradigm*: P1 rule, template, or retrieval; P2 task-specific neural; P3 fine-tuned pretrained; P4 large (vision–)language model; P5 human–AI co-authoring. *Inputs* (see (1)): *v* visual; *c* document context; *d* structured source; *v→d* structure recovered from the visual. [link] directs to paper websites; [code] directs to code websites.
 
 | **System** | Year | Stage | Setting | Visual types | Paradigm | Inputs | Links |
 |:---|:---|:---|:---|:---|:---|:---|:---|
@@ -317,7 +317,7 @@ Representative Datasets
 
 ### Deployed AI Tools
 
-*Table 11 in the paper.* Deployed AI tools that describe visuals for BLV readers, by stage of the document life cycle, according to their official documentation (accessed November 2026). Q&A: the reader can ask follow-up questions.
+*Table XI in the paper.* Deployed AI tools that describe visuals for BLV readers, by stage of the document life cycle, according to their official documentation (accessed November 2026). Q&A: the reader can ask follow-up questions.
 
 | **Tool** | Stage | What it produces | Q&A |
 |:---|:---|:---|:---|
@@ -335,7 +335,7 @@ Representative Datasets
 
 ### Failure Modes
 
-*Table 12 in the paper.* Failure modes of generated alt-text. Examples refer to the running example of Fig. 4 unless stated otherwise.
+*Table XII in the paper.* Failure modes of generated alt-text. Examples refer to the running example of Fig. 4 unless stated otherwise.
 
 | **Dimension** | **Failure** | **Example** | **Most affected** | **Why dangerous** |
 |:---|:---|:---|:---|:---|
@@ -352,7 +352,7 @@ Representative Datasets
 
 ### Evaluation Measures against the FRUiT Framework
 
-*Table 13 in the paper.* Evaluation methods assessed against the four dimensions of the FRUiT framework (Section 7.5). ✓: measured directly; ○: partly or indirectly; ✗: not measured. [link]/[code]: paper/code website.
+*Table XIII in the paper.* Evaluation methods assessed against the four dimensions of the FRUiT framework (Section VII-E). ✓: measured directly; ○: partly or indirectly; ✗: not measured. [link]/[code]: paper/code website.
 
 | Method family | Ref. | Faithful | Relevant | Usable | Trust | Links |
 |:---|:---|:---|:---|:---|:---|:---|
@@ -369,11 +369,11 @@ Representative Datasets
 
 ### The FRUiT Evaluation Framework
 
-*Table 14 in the paper.* The FRUiT framework (Faithfulness, Relevance, Usability, Trust): what to measure and the minimum to report per dimension.
+*Table XIV in the paper.* The FRUiT framework (Faithfulness, Relevance, Usability, Trust): what to measure and the minimum to report per dimension.
 
 | **Dimension** | What to measure | Minimum to report |
 |:---|:---|:---|
-| **F**aithfulness | Consistency with *v* and *d*; numerical accuracy; relation and topology correctness; hallucination rate [\[170\]](https://doi.org/10.18653/v1/P19-1483)[\[159\]](https://doi.org/10.18653/v1/2024.acl-long.472) | Statement-level error rate against *d* or a human check, by failure mode (Table 12) |
+| **F**aithfulness | Consistency with *v* and *d*; numerical accuracy; relation and topology correctness; hallucination rate [\[170\]](https://doi.org/10.18653/v1/P19-1483)[\[159\]](https://doi.org/10.18653/v1/2024.acl-long.472) | Statement-level error rate against *d* or a human check, by failure mode (Table XII) |
 | **R**elevance | Consistency with *c*; coverage of the visual's purpose; redundancy with the surrounding text [\[16\]](https://doi.org/10.18653/v1/2022.emnlp-main.309) | Ratings collected with the context shown to the raters |
 | **U**sability | Task completion; time to answer; preference and usefulness; cognitive load [\[11\]](https://doi.org/10.1109/TVCG.2021.3114770)[\[81\]](https://doi.org/10.1145/3706598.3714329) | A task-based study, with BLV participants where feasible |
 | **T**rust | Rate of unsupported claims; calibration of stated uncertainty; traceability of each statement to evidence [\[19\]](https://doi.org/10.1145/2998181.2998364)[\[36\]](https://doi.org/10.1145/3663547.3746393) | Share of statements linked to evidence in *v*, *c*, or *d* |
@@ -386,7 +386,7 @@ Representative Datasets
 
 ### Qualitative Comparison of Methods
 
-*Table 15 in the paper.* Comparison of representative methods. *Inputs* (see (1)): *v* visual; *c* document context; *d* given structured source; *v→d* structure recovered from the visual and then used for generation. [link] directs to paper websites; [code] directs to code websites.
+*Table XV in the paper.* Comparison of representative methods. *Inputs* (see (1)): *v* visual; *c* document context; *d* given structured source; *v→d* structure recovered from the visual and then used for generation. [link] directs to paper websites; [code] directs to code websites.
 
 | **Method** | Visual | Paradigm | Inputs | Output | Main strength | Main limitation | Links |
 |:---|:---|:---|:---|:---|:---|:---|:---|
@@ -408,7 +408,7 @@ Representative Datasets
 
 ### ChartQA Benchmark
 
-*Table 17 in the paper.* ChartQA relaxed accuracy (\%) as reported by Masry *et al.* [\[80\]](https://arxiv.org/abs/2407.04172). Aug.: automatically generated questions; Human: human-written questions; –: not reported. [link] directs to paper websites; [code] directs to code websites.
+*Table XVII in the paper.* ChartQA relaxed accuracy (\%) as reported by Masry *et al.* [\[80\]](https://arxiv.org/abs/2407.04172). Aug.: automatically generated questions; Human: human-written questions; –: not reported. [link] directs to paper websites; [code] directs to code websites.
 
 | **Model** | Aug. | Human | Average | Links |
 |:---|:---|:---|:---|:---|
@@ -425,7 +425,7 @@ Representative Datasets
 
 ### Which Approach Should I Use?
 
-*Table 18 in the paper.* Which approach should I use? Starting points by situation, derived from the reviewed evidence (Sections 5–7). *v→d*: recover the structure from the visual, then generate from it.
+*Table XVIII in the paper.* Which approach should I use? Starting points by situation, derived from the reviewed evidence (Sections V–VII). *v→d*: recover the structure from the visual, then generate from it.
 
 | Your situation | Best starting point | Avoid relying on | Key evaluation | Read first |
 |:---|:---|:---|:---|:---|
@@ -442,7 +442,7 @@ Representative Datasets
 
 ### Open Challenges and Research Directions
 
-*Table 19 in the paper.* Open challenges (C1–C8) and the research directions (D1–D7) that address them.
+*Table XIX in the paper.* Open challenges (C1–C8) and the research directions (D1–D7) that address them.
 
 | **Challenge** | Direction |
 |:---|:---|
